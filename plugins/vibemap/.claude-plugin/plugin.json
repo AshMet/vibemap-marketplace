@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "vibemap",
+  "displayName": "VibeMap — Spec Layer for Vibe Coding",
+  "version": "1.0.0",
+  "description": "Turn a product idea into a complete linked spec — personas, features, user stories, acceptance criteria, pages — that your coding agent builds from without drifting.",
+  "author": {
+    "name": "VibeMap",
+    "email": "support@vibemap.ai",
+    "url": "https://vibemap.ai"
+  },
+  "homepage": "https://vibemap.ai",
+  "repository": "https://github.com/AshMet/vibemap-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "spec-driven-development",
+    "product-spec",
+    "prd",
+    "user-stories",
+    "acceptance-criteria",
+    "vibe-coding",
+    "planning",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json",
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "VibeMap API key",
+      "description": "Your vm_… key from vibemap.ai -> Account -> MCP. Required for the MCP tools (Pro plan or higher). The spec-architect skill and agent work without it.",
+      "sensitive": true,
+      "required": false
+    }
+  }
+}
