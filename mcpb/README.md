@@ -15,6 +15,10 @@ npx @anthropic-ai/mcpb pack . ../vibemap.mcpb    # produces the installable bund
 `vibemap.mcpb` is a zip of `manifest.json` + `server/`. Users install it by
 dragging it into Claude Desktop → Settings → Extensions, then paste their key.
 
+## Privacy Policy
+
+VibeMap's privacy policy is published at **https://vibemap.ai/privacy**. This connector runs locally: it launches `@vibemap.ai/mcp-server`, which sends only the requests you make (and your API key) to `https://vibemap.ai` to read and write your own VibeMap projects. No data is sent anywhere else, and the connector stores nothing beyond the API key you provide, which is held in Claude Desktop's secure storage.
+
 ## Before submitting to the Anthropic Connectors directory
 
 - [ ] Add `icon.png` (256×256 or 512×512, transparent) next to `manifest.json`
