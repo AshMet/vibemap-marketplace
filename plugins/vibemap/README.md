@@ -24,8 +24,17 @@ key (Pro plan or higher).
 ```
 
 When enabling, you'll be asked for an optional **VibeMap API key** — paste your
-`vm_…` key from [vibemap.ai → Account → MCP](https://vibemap.ai). Leave it blank to
-use just the free skill and agent.
+`vm_…` key from [vibemap.ai → Account → Developer](https://vibemap.ai/account?tab=developer).
+Leave it blank to use just the free skill and agent.
+
+**If you left it blank**, the `vibemap_*` tools still appear, but every call fails with
+`VIBEMAP_API_KEY is not set` — the plugin has no key to authenticate with. Add one any time:
+run `/plugin`, open **VibeMap**, paste your key into **VibeMap API key**, then restart Claude
+Code so the MCP server picks it up.
+
+A `vm_…` key is only valid on the VibeMap instance that issued it. To point the plugin at a
+local or self-hosted VibeMap, export `VIBEMAP_BASE_URL` before starting Claude Code; it
+defaults to `https://vibemap.ai`.
 
 ## Use
 

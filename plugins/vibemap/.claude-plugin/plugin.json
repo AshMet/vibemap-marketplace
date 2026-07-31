@@ -27,7 +27,7 @@
     "api_key": {
       "type": "string",
       "title": "VibeMap API key",
-      "description": "Your vm_… key from vibemap.ai -> Account -> MCP. Required for the MCP tools (Pro plan or higher). The spec-architect skill and agent work without it.",
+      "description": "Your vm_… key from vibemap.ai -> Account -> Developer (Pro plan or higher). Leave blank to use only the free spec-architect skill and agent — every vibemap_* MCP tool then fails with 'VIBEMAP_API_KEY is not set' until you paste a key here via /plugin.",
       "sensitive": true,
       "required": false
     }

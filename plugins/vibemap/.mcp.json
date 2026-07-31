@@ -5,7 +5,7 @@
       "args": ["-y", "@vibemap.ai/mcp-server"],
       "env": {
         "VIBEMAP_API_KEY": "${user_config.api_key}",
-        "VIBEMAP_BASE_URL": "https://vibemap.ai"
+        "VIBEMAP_BASE_URL": "${VIBEMAP_BASE_URL:-https://vibemap.ai}"
       }
     }
   }
