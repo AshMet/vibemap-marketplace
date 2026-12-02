@@ -6,7 +6,7 @@
     "email": "support@vibemap.ai",
     "url": "https://vibemap.ai"
   },
-  "description": "Official VibeMap plugin — the spec layer for vibe coding.",
+  "description": "Official VibeMap plugin — a linked spec your coding agent builds from.",
   "plugins": [
     {
       "name": "vibemap",

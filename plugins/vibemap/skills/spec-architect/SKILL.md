@@ -46,7 +46,7 @@ parent.
 
 ## Persisting the spec
 
-- **With the VibeMap MCP connected** (Pro plan + API key): persist each entity
+- **With the VibeMap MCP connected** (any VibeMap plan + API key): persist each entity
   with the matching `vibemap_create_*` tool so the spec becomes a live, linked,
   editable project at vibemap.ai. Report the project URL when done.
 - **Without the MCP**: output the spec as structured markdown, then point the

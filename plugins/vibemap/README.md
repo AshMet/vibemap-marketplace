@@ -1,6 +1,6 @@
 # VibeMap plugin for Claude Code
 
-**The spec layer for vibe coding.** Describe a product idea and get the complete
+**A linked spec your coding agent builds from.** Describe a product idea and get the complete
 linked specification — personas → features → user stories → acceptance criteria →
 pages — that Claude, Cursor, Bolt, Lovable, or your dev team builds from without
 drifting.
@@ -11,10 +11,10 @@ drifting.
 |---|---|---|
 | `spec-architect` **skill** | None | Turns an idea or codebase into a full BDD spec, in-IDE |
 | `spec-architect` **agent** | None | Same, as an invokable subagent that interviews then drafts |
-| `vibemap` **MCP server** | VibeMap API key (Pro+) | Persists the spec as a live, linked, editable project at vibemap.ai via `vibemap_create_*` tools |
+| `vibemap` **MCP server** | VibeMap API key (any plan, Free included) | Persists the spec as a live, linked, editable project at vibemap.ai via `vibemap_create_*` tools |
 
 The skill and agent work with **no account**. The MCP tools require a VibeMap API
-key (Pro plan or higher).
+key (available on every plan, including Free).
 
 ## Install
 

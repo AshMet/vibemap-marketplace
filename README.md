@@ -1,7 +1,7 @@
 # VibeMap marketplace for Claude Code
 
-Official Claude Code plugin marketplace for **[VibeMap](https://vibemap.ai)** — the
-spec layer for vibe coding.
+Official Claude Code plugin marketplace for **[VibeMap](https://vibemap.ai)** — a
+linked spec your coding agent builds from.
 
 ## Install
 
@@ -17,7 +17,7 @@ before building.
 
 | Plugin | Description |
 |---|---|
-| [`vibemap`](./plugins/vibemap) | Turn a product idea into a complete linked spec — personas, features, user stories, acceptance criteria, pages — your coding agent builds from. Ships a free spec-architect skill + agent and the VibeMap MCP tools (Pro+ API key). |
+| [`vibemap`](./plugins/vibemap) | Turn a product idea into a complete linked spec — personas, features, user stories, acceptance criteria, pages — your coding agent builds from. Ships a free spec-architect skill + agent and the VibeMap MCP tools (free VibeMap account API key). |
 
 ## About
 

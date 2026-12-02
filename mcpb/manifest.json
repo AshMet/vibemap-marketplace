@@ -1,7 +1,7 @@
 {
   "manifest_version": "0.3",
   "name": "vibemap",
-  "display_name": "VibeMap — Spec Layer for Vibe Coding",
+  "display_name": "VibeMap — Linked Specs for Your Coding Agent",
   "version": "1.0.0",
   "description": "Turn a product idea into a complete linked spec — personas, features, user stories, acceptance criteria, pages — that your coding agent builds from without drifting.",
   "author": {
@@ -47,7 +47,7 @@
     "api_key": {
       "type": "string",
       "title": "VibeMap API key",
-      "description": "Your vm_… key from vibemap.ai -> Account -> MCP. Required (Pro plan or higher) for the VibeMap tools.",
+      "description": "Your vm_… key from vibemap.ai -> Account -> Developer. Required for the VibeMap tools (available on every plan, including Free).",
       "sensitive": true,
       "required": true
     }
