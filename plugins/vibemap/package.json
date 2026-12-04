@@ -1,0 +1,10 @@
+{
+  "name": "vibemap-claude-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lockfile wrapper pinning @vibemap.ai/mcp-server for the VibeMap plugin",
+  "license": "MIT",
+  "dependencies": {
+    "@vibemap.ai/mcp-server": "2.14.0"
+  }
+}

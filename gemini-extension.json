@@ -1,0 +1,17 @@
+{
+  "name": "vibemap",
+  "version": "1.0.0",
+  "description": "Turn a product idea into a complete linked spec — personas, features, user stories, acceptance criteria, pages — that your coding agent builds from without drifting.",
+  "mcpServers": {
+    "vibemap": {
+      "description": "VibeMap MCP server (@vibemap.ai/mcp-server, 56 tools) — read linked specs, reverse-engineer codebases, and sync kanban progress with vibemap.ai.",
+      "command": "npx",
+      "args": ["-y", "@vibemap.ai/mcp-server@2.14.0"],
+      "env": {
+        "VIBEMAP_API_KEY": "${VIBEMAP_API_KEY}",
+        "VIBEMAP_BASE_URL": "https://vibemap.ai"
+      }
+    }
+  },
+  "contextFileName": "plugins/vibemap/skills/spec-architect/SKILL.md"
+}
