@@ -1,0 +1,22 @@
+{
+  "name": "vibemap",
+  "displayName": "VibeMap — Linked Specs for Your Coding Agent",
+  "version": "1.0.0",
+  "description": "Turn a product idea into a complete linked spec — personas, features, user stories, acceptance criteria, pages — that your coding agent builds from without drifting.",
+  "author": {
+    "name": "VibeMap",
+    "email": "support@vibemap.ai"
+  },
+  "license": "MIT",
+  "keywords": [
+    "spec-driven-development",
+    "product-spec",
+    "prd",
+    "user-stories",
+    "acceptance-criteria",
+    "vibe-coding",
+    "planning",
+    "mcp"
+  ],
+  "logo": "assets/logo.png"
+}

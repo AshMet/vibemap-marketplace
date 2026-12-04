@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "vibemap": {
+      "command": "npx",
+      "args": ["-y", "@vibemap.ai/mcp-server@2.14.0"],
+      "env": {
+        "VIBEMAP_API_KEY": "${VIBEMAP_API_KEY}",
+        "VIBEMAP_BASE_URL": "https://vibemap.ai"
+      }
+    }
+  }
+}

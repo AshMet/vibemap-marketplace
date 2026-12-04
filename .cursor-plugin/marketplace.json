@@ -1,0 +1,18 @@
+{
+  "name": "vibemap-marketplace",
+  "owner": {
+    "name": "VibeMap",
+    "email": "support@vibemap.ai"
+  },
+  "metadata": {
+    "description": "Official VibeMap plugin — a linked spec your coding agent builds from.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "vibemap",
+      "source": "./plugins/vibemap",
+      "description": "Turn a product idea into a complete linked spec — personas, features, user stories, acceptance criteria, pages — that your coding agent builds from without drifting."
+    }
+  ]
+}
