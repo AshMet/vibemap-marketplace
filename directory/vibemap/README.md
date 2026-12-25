@@ -13,23 +13,17 @@ Lovable, or your dev team can then build from it without drifting.
 | `spec-architect` agent | Does the same as a subagent that interviews you first, then drafts |
 
 Both work with no VibeMap account and no API key. The plugin contains only
-instructions for Claude: it runs no code and connects to no server.
+instructions for Claude: it runs no code, connects to no server, and sends no data to
+VibeMap.
 
 ## Use
 
 Ask Claude to "spec this out with VibeMap before we build", or pick the
 `spec-architect` skill from the plugin. You get the spec as structured markdown.
 
-## Saving specs to VibeMap
-
-To keep a spec as a live, linked, editable project, use it with a
-[VibeMap](https://vibemap.ai) account. The VibeMap MCP server is a separate install,
-described in its [own repository](https://github.com/AshMet/vibemap-mcp). When it is
-connected, this plugin saves each part of the spec to your project.
-
 ## Links
 
-- Product: https://vibemap.ai
+- Made by VibeMap: https://vibemap.ai
 - Support: support@vibemap.ai
 
 Licensed MIT.
