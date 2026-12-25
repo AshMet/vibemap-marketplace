@@ -11,6 +11,10 @@
   },
   "homepage": "https://vibemap.ai",
   "repository": "https://github.com/AshMet/vibemap-marketplace",
+  "documentationUrl": "https://vibemap.ai/docs",
+  "supportUrl": "https://vibemap.ai/contact",
+  "privacyPolicyUrl": "https://vibemap.ai/privacy",
+  "termsOfServiceUrl": "https://vibemap.ai/terms",
   "license": "MIT",
   "keywords": [
     "spec-driven-development",
